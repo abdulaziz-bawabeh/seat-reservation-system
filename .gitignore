@@ -1,0 +1,49 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Laravel Backend
+Backend/vendor/
+Backend/node_modules/
+Backend/storage/logs/
+Backend/storage/framework/cache/
+Backend/storage/framework/sessions/
+Backend/storage/framework/views/
+Backend/bootstrap/cache/*.php
+
+# Flutter Frontend
+Flutter/.dart_tool/
+Flutter/build/
+Flutter/.packages
+Flutter/.flutter-plugins
+Flutter/.flutter-plugins-dependencies
+
+# Android / iOS generated
+Flutter/android/.gradle/
+Flutter/ios/Pods/
+
+# IDE / Editor
+.idea/
+.vscode/
+**/.vs/
+
+# Local/system files
+*.rnd
+**/.rnd
+
+# Firebase files if exist
+**/google-services.json
+**/GoogleService-Info.plist
+*firebase-adminsdk*.json
+
+# Python/cache files if exist
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.pyc
